@@ -10,4 +10,15 @@ This repository contains the dataset and source codes for the study **“Predict
 
 If you use this repository or dataset in your research, please cite the corresponding publication:
 
-...
+Demirci, S., Şahin, D. Ö., Demirci, S., Tünçay, M. M., & Attallah, M. M. (2026). Predicting grain growth kinetic in steels using machine learning and XAI for mechanical properties. PloS one, 21(1), e0341053.
+
+@article{demirci2026predicting,
+  title={Predicting grain growth kinetic in steels using machine learning and XAI for mechanical properties},
+  author={Demirci, Selim and {\c{S}}ahin, Durmu{\c{s}} {\"O}zkan and Demirci, Sercan and T{\"u}n{\c{c}}ay, Mehmet Masum and Attallah, Moataz M},
+  journal={PloS one},
+  volume={21},
+  number={1},
+  pages={e0341053},
+  year={2026},
+  publisher={Public Library of Science San Francisco, CA USA}
+}
